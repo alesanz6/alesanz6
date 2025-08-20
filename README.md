@@ -1,6 +1,6 @@
 ## ¡Hola! 👋 Soy Alejandro Sanz
 ## 🚀 Sobre mí
-Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Desarrollo de Aplicaciones Web (DAW)** con las pilas puestas en convertirme en el desarrollador que tu equipo necesita.
+Tecnico **Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Desarrollo de Aplicaciones Web (DAW)** con las pilas puestas en convertirme en el desarrollador que tu equipo necesita.
 Actualmente estoy haciendo prácticas en **Sagatech**, donde cada día aprendo algo nuevo.
 
 ## 🛠️ Tecnologías que manejo
