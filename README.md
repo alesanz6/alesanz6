@@ -9,7 +9,7 @@ Control de versiones: Git & GitHub<br>
 Siempre aprendiendo: Porque en este mundo, el que no evoluciona, se queda obsoleto<br>
 
 ## 📚 Estado actual
-✅ DAM: Prácticas en curso en Sagatech<br>
+✅ DAM: Grado Superior finalizado<br>
 🔄 DAW: Solo me quedan las prácticas y el proyecto final<br>
 🎯 Próximo objetivo: Encontrar mi primer trabajo como desarrollador<br>
 
