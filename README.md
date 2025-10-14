@@ -1,7 +1,7 @@
 ## ¡Hola! 👋 Soy Alejandro Sanz
 ## 🚀 Sobre mí
 Tecnico **Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Desarrollo de Aplicaciones Web (DAW)** con las pilas puestas en convertirme en el desarrollador que tu equipo necesita.
-Actualmente estoy haciendo prácticas en **Sagatech**, donde cada día aprendo algo nuevo.
+He realizado mis prácticas en **Sagatech**, donde he aprendido tecnologías como Astro, TalwindCSS, Git y GitHub.
 
 ## 🛠️ Tecnologías que manejo
 Frontend: Astro, Tailwind CSS, JavaScript<br>
