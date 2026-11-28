@@ -1,26 +1,41 @@
 ## ¡Hola! 👋 Soy Alejandro Sanz
-## 🚀 Sobre mí
-Tecnico **Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Desarrollo de Aplicaciones Web (DAW)** con las pilas puestas en convertirme en el desarrollador que tu equipo necesita.
-He realizado mis prácticas en **Sagatech**, donde he aprendido tecnologías como Astro, TalwindCSS, Git y GitHub.
+## 🚀 About Me
+I'm a software developer with a background in **Multiplatform Application Development (DAM)** and **Web Application Development (DAW)**.
+
+I'm currently working as a **Software Development Engineer in Test** at Solera Center of Excellence, where I focus on software testing, test automation and quality assurance.
+
+I work mainly with Playwright and TypeScript, creating and maintaining automated tests, as well as performing functional and regression testing. I also have previous experience developing web and desktop applications, which helps me understand the software development process from both sides.
+
+I'm always interested in learning new technologies and improving the way software is developed and tested.
 
 ## 🛠️ Tecnologías que manejo
-Backend: Java, PHP, C# <br>
-Frontend: Astro, Tailwind CSS, JavaScript<br>
-Control de versiones: Git & GitHub<br>
-Siempre aprendiendo: Porque en este mundo, el que no evoluciona, se queda obsoleto<br>
+**Test Automation**: Playwright, TypeScript, Selenium (basic knowledge)<br>
+**Testing & QA**: Functional Testing, Regression Testing, Test Case Design, TestRail<br>
+**Backend & APIs**: Java, PHP, SOAP, XML<br>
+**Frontend**: JavaScript, Astro, Tailwind CSS<br>
+**Database**: MySQL<br>
+**Tools & Version Control**: Jira, Git, GitHub<br>
 
-## 📚 Estado actual
-✅ DAM: Grado Superior finalizado<br>
-🔄 DAW: Solo me quedan las prácticas y el proyecto final<br>
-🎯 Próximo objetivo: Encontrar mi primer trabajo como desarrollador<br>
+## 🎓 Education
 
-## 🌟 Lo que me define
-🧠 Curioso nato: Me encanta explorar nuevas tecnologías<br>
-💪 Proactivo: Si no sé algo, lo aprendo<br>
-🤝 Colaborativo: Creo que los mejores proyectos se hacen en equipo<br>
+**Higher Technician Diploma in Web Application Development (DAW)** – Completed July 2026.
 
-## 🎯 Buscando oportunidades
-Estoy en búsqueda de mi primer puesto profesional como desarrollador. Si tu empresa necesita a alguien con ganas de comerse el mundo (y escribir código limpio), ¡hablemos!
+**Higher Technician Diploma in Multiplatform Application Development (DAM)** – Completed July 2025.
+
+## 🌱 What I'm Interested In
+
+-Test automation and software quality.
+
+-Improving testing processes and application reliability.
+
+-Learning new tools and technologies.
+
+-Understanding how applications work behind the scenes.
+
+## 🤝 Let's Connect
+
+I'm always open to connecting with other developers, QA engineers and people working in tech.
+
 
 ## Linkedin
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-sanz-antunez-aa104b319)
