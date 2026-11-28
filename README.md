@@ -24,13 +24,13 @@ I'm always interested in learning new technologies and improving the way softwar
 
 ## 🌱 What I'm Interested In
 
--Test automation and software quality.
+*Test automation and software quality.
 
--Improving testing processes and application reliability.
+*Improving testing processes and application reliability.
 
--Learning new tools and technologies.
+*Learning new tools and technologies.
 
--Understanding how applications work behind the scenes.
+*Understanding how applications work behind the scenes.
 
 ## 🤝 Let's Connect
 
