@@ -38,6 +38,5 @@ I'm always open to connecting with other developers, QA engineers and people wor
 
 
 ## Linkedin
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/
-alejandro-sanz-antúnez-aa104b319)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-sanz-antunez-aa104b319/)
 
